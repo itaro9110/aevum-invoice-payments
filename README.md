@@ -22,7 +22,7 @@ That last rule is the point. The starter kit's `Checkout` lets anyone pay any or
 | InvoiceRegistry (Aevum testnet, 44005) | [`0x3BF4E9e4bf6f1d4b6D0Ec79E6Bc17c50da080C10`](https://explorer-test.qday.info/address/0x3BF4E9e4bf6f1d4b6D0Ec79E6Bc17c50da080C10) |
 | Checkout (Aevum testnet, 44005) | [`0xA79F2cCB4470f5E499eA60a08888b49636AA6228`](https://explorer-test.qday.info/address/0xA79F2cCB4470f5E499eA60a08888b49636AA6228) |
 | tUSD8 | [`0x456569838f1d43009A91ebA4263147Afd7233483`](https://explorer-test.qday.info/address/0x456569838f1d43009A91ebA4263147Afd7233483) |
-| Deployed from commit | [`1ace18f`](https://github.com/itaro9110/aevum-invoice-payments/commit/1ace18fc593fbabbad988ef697c946c05984a780) |
+| Deployed from commit | [`2b2fb06`](https://github.com/itaro9110/aevum-invoice-payments/commit/2b2fb06ae14a04948b6e157b784c4aa4cc48e1ac) (sources identical to local `1ace18f`) |
 
 Example transactions (live on Aevum testnet, 2 Dec 2026 — demo invoice `0xbe6a8d07…ec61f`, 1 tUSD8, payer + merchant main-burner; see `docs/ARCHITECTURE.md` for the full transcript):
 

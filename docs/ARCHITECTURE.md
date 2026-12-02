@@ -70,7 +70,7 @@ The merchant can cancel an Unpaid invoice (`cancelInvoice`). A settled invoice c
 | tUSD8 | `0x456569838f1d43009A91ebA4263147Afd7233483` | QDay |
 | Multicall3 | `0xcA11bde05977b3631167028862bE2a173976CA11` | QDay |
 
-Deployed from commit: [`1ace18f`](https://github.com/itaro9110/aevum-invoice-payments/commit/1ace18fc593fbabbad988ef697c946c05984a780).
+Deployed from commit: [`2b2fb06`](https://github.com/itaro9110/aevum-invoice-payments/commit/2b2fb06ae14a04948b6e157b784c4aa4cc48e1ac) (sources identical to local `1ace18f`).
 
 Live demo on testnet (2 Dec 2026): invoice `0xbe6a8d07ca305ff931eb7518a95bf6604cf4d876d1a6b5235f4b8fe1dc1ec61f` (1 tUSD8) — created in tx [`0x4c3693c9…`](https://explorer-test.qday.info/tx/0x4c3693c90b32271d74f2891a6625af08927c504a98abe2e8d63effdaae34ed40) (block 4645788), paid exactly in tx [`0x2389050e…`](https://explorer-test.qday.info/tx/0x2389050e2c91c278561af79ce83cc1935b99ad8571e9213151194480366fdcda) (block 4645806); `statusOf` = Paid, `paymentOf` = payer main-burner, amount 1,000,000, paidAt 1796174512.
 
